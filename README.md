@@ -33,7 +33,7 @@ This is an early **Alpha** release built on a lightweight Java 8 WebView engine
 
 ## 📜 License & Author
 Created by **user "theofan"**.
-* **GitHub:** `@theofan-Gitgub`https://github.com/theofan-Gitgub https://gamejolt.com/@Theofan
+* **GitHub:** `@theofan-Gitgub`https://github.com/theofan-Gitgub 
 * **Game Jolt:** `@Theofan` https://gamejolt.com/@Theofan
 
 This work is licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**.  
