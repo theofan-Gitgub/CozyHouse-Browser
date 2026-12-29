@@ -33,8 +33,8 @@ This is an early **Alpha** release built on a lightweight Java 8 WebView engine
 
 ## 📜 License & Author
 Created by **user "theofan"**.
-* **GitHub:** `@theofan-Gitgub`https://gamejolt.com/@Theofan
-* **Game Jolt:** `@Theofan`https://github.com/theofan-Gitgub
+* **GitHub:** `@theofan-Gitgub`https://github.com/theofan-Gitgub https://gamejolt.com/@Theofan
+* **Game Jolt:** `@Theofan` https://gamejolt.com/@Theofan
 
 This work is licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**.  
 You may share and redistribute the original unmodified software with proper credit to the author, for non-commercial purposes only. See `LICENSE.txt` for full details.
