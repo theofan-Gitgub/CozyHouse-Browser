@@ -32,7 +32,7 @@ This is an early **Alpha** release built on a lightweight Java 8 WebView engine
 ---
 
 ## 📜 License & Author
-Created by **user "theofan"** (*Duck Games Co LLC*).
+Created by **user "theofan"**.
 * **GitHub:** `@theofan-Gitgub`https://gamejolt.com/@Theofan
 * **Game Jolt:** `@Theofan`https://github.com/theofan-Gitgub
 
